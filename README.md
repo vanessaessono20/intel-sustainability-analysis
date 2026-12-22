@@ -102,6 +102,30 @@ Laptops represented approximately 67.8% of the devices analyzed, making them the
 
 The analysis illustrates the potential environmental benefits of extending the useful life of electronic devices through repurposing.
 
+## Data Visualizations
+
+The following visualizations were created using Microsoft Excel to communicate the previously reported analytical findings.
+
+### Sustainability Impact Summary
+
+![Sustainability Impact Summary](sustainability_kpi_summary.png)
+
+### Device Distribution by Type
+
+![Device Distribution](device_distribution.png)
+
+Laptops account for approximately 67.8% of the device records, while desktops account for 32.2%.
+
+### Regional CO₂ Savings Analysis
+
+![Regional CO2 Savings](regional_co2_savings.png)
+
+Asia has the highest reported average annual CO₂ savings per device among the three regions analyzed.
+
+*Source: Global Career Accelerator educational dataset (2024). Environmental savings are hypothetical estimates. Visualizations are based on previously reported results, not newly executed SQL queries.*
+
+
+
 ## Business Recommendations
 
 - Prioritize functional devices that can continue to be used effectively instead of recycling them prematurely.
