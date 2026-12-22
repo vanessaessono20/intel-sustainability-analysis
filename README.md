@@ -124,8 +124,6 @@ Asia has the highest reported average annual CO₂ savings per device among the 
 
 *Source: Global Career Accelerator educational dataset (2024). Environmental savings are hypothetical estimates. Visualizations are based on previously reported results, not newly executed SQL queries.*
 
-
-
 ## Business Recommendations
 
 - Prioritize functional devices that can continue to be used effectively instead of recycling them prematurely.
@@ -139,6 +137,15 @@ Asia has the highest reported average annual CO₂ savings per device among the 
 This project demonstrates how SQL can be used to combine relational datasets, calculate sustainability metrics, identify trends, and support business decision-making.
 
 It also highlights the potential role of data analytics in environmental sustainability and electronic waste reduction.
+
+## Dataset Availability and Project Limitations
+
+- The original dataset was provided through the Global Career Accelerator educational platform.
+- The original database is no longer accessible to the author, and the raw dataset is not included in this repository.
+- The SQL queries were reviewed and refined for portfolio presentation but have not been re-executed against the original database.
+- The Excel workbook and visualizations were created using previously reported analytical results.
+- The environmental savings presented in this project are hypothetical estimates, not independently verified environmental outcomes.
+- Full reproduction of the SQL analysis requires access to the original database or an equivalent dataset.
 
 ## Disclaimer
 
