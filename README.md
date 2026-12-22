@@ -147,6 +147,18 @@ It also highlights the potential role of data analytics in environmental sustain
 - The environmental savings presented in this project are hypothetical estimates, not independently verified environmental outcomes.
 - Full reproduction of the SQL analysis requires access to the original database or an equivalent dataset.
 
+  ## Repository Contents
+
+| File | Description |
+|---|---|
+| [README.md](README.md) | Project overview, methodology, key findings, visualizations, and business recommendations. |
+| [sustainability_analysis.sql](sustainability_analysis.sql) | SQL queries used for data preparation, KPI calculations, and exploratory data analysis. |
+| [intel_sustainability_results.xlsx](intel_sustainability_results.xlsx) | Excel workbook containing summary data, formulas, charts, and KPI cards. |
+| [sustainability_kpi_summary.png](sustainability_kpi_summary.png) | Visual summary of the four main sustainability KPIs. |
+| [device_distribution.png](device_distribution.png) | Doughnut chart showing the distribution of laptops and desktops. |
+| [regional_co2_savings.png](regional_co2_savings.png) | Bar chart comparing estimated average annual CO₂ savings per device across regions. |
+
+
 ## Disclaimer
 
 This is an educational project completed through the Global Career Accelerator.
